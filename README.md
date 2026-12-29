@@ -62,3 +62,7 @@ screenshots/           README images
 ## Notes
 
 Battery details such as health and temperature depend on what each device and Android version reports, so some values may be unavailable on certain phones.
+
+## License
+
+Released under the [MIT License](LICENSE).
